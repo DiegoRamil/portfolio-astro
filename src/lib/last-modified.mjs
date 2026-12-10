@@ -1,6 +1,6 @@
 import { execFileSync } from "node:child_process";
 
-const CONTENT_PATHS = ["src/data", "src/components", "src/pages"];
+const CONTENT_PATHS = ["src/data", "src/components", "src/pages", "src/layouts"];
 
 // Date of the last commit that changed visible content, so dateModified and
 // sitemap lastmod only move when the page actually changes.
